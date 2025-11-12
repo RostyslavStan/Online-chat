@@ -1,0 +1,180 @@
+/* Загальний стиль */
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #121212;
+  color: #fff;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+/* Екран очікування (WaitingRoom) */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 1rem;
+  background: linear-gradient(135deg, #1f1f1f, #2a2a2a);
+}
+
+form h1 {
+  font-size: 2rem;
+  color: #00bfff;
+  margin-bottom: 1rem;
+}
+
+form input {
+  width: 280px;
+  padding: 10px 14px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background-color: #222;
+  color: #fff;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #00bfff;
+  background-color: #1a1a1a;
+}
+
+form button {
+  width: 120px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #00bfff;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+form button:hover {
+  background-color: #0090cc;
+}
+
+/* Вікно чату */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;      
+  width: 40vw;       
+  max-width: 600px;  
+  min-width: 300px; 
+  margin: 2rem auto; 
+  background-color: #181818;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 2px solid #333;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #333;
+}
+
+.chat-header h1 {
+  font-size: 1.3rem;
+  color: #00bfff;
+}
+
+.chat-header button {
+  background: transparent;
+  border: none;
+  color: #bbb;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.chat-header button:hover {
+  color: #ff5c5c;
+}
+
+/* Повідомлення */
+.messages-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  scrollbar-width: thin;
+  scrollbar-color: #333 transparent;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  background-color: #262626;
+  align-self: flex-start;
+}
+
+.message.me {
+  align-self: flex-end;
+  background-color: #00bfff;
+  color: #fff;
+}
+
+.message span {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: #00bfff;
+}
+
+.message.me span {
+  color: #fff;
+}
+
+/* Поле вводу */
+.input-container {
+  display: flex;
+  gap: 0.5rem;
+  border-top: 1px solid #333;
+  padding-top: 0.7rem;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #222;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.input-container input:focus {
+  outline: none;
+  background-color: #1a1a1a;
+}
+
+.input-container button {
+  background-color: #00bfff;
+  border: none;
+  border-radius: 8px;
+  padding: 0 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-container button:hover {
+  background-color: #0090cc;
+}
